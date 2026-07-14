@@ -1,16 +1,20 @@
-## Hi there 👋
+### About Me
 
-<!--
-**snehil3a/snehil3a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Your Name"
+        self.role = "Software Engineer | Web Developer"
+        self.education = "B.S. Computer Science @ Your University"
+        self.interests = [
+            "Full-Stack Development",
+            "Cloud Computing",
+            "Open Source Contribution"
+        ]
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    def current_focus(self):
+        return {
+            "building": "Scalable web applications",
+            "learning": "Next.js & Kubernetes",
+            "exploring": "AI integrations"
+        }
