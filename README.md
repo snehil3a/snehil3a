@@ -1,20 +1,16 @@
 ### About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Your Name"
-        self.role = "Software Engineer | Web Developer"
-        self.education = "B.S. Computer Science @ Your University"
-        self.interests = [
-            "Full-Stack Development",
-            "Cloud Computing",
-            "Open Source Contribution"
-        ]
+$ curl -s https://api.github.com/users/snehilanand | jq '.'
 
-    def current_focus(self):
-        return {
-            "building": "Scalable web applications",
-            "learning": "Next.js & Kubernetes",
-            "exploring": "AI integrations"
-        }
+{
+  "name": "Snehil Anand",
+  "title": "Software Engineer || Web Developer",
+  "origin": "VTU (B.E.)",
+  "focus": {
+    "core": "Full-Stack Development & Local and Cloud AI Integration",
+    "learning_curve": "AI Tools, MCP server"
+  }
+}
+
+$ snehilanand --status
+> [RUNNING] Optimizing web applications and building open-source tools.
